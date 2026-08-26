@@ -21,12 +21,12 @@ Aplicație web interactivă de tip Full-Stack cu sistem securizat de autentifica
 * **Tratare erori & Validare:** Prevenirea duplicării utilizatorilor cu alerte JavaScript dinamice.
 
 ### 2. 📍 Hartă Geospațială Interactivă
-* Preluare dinamică a coordonatelor (`lat`, `longi`) din tabela `points` a bazei de date[cite: 1].
-* Randare markeri pe hartă cu etichete/descrieri customizate[cite: 1].
+* Preluare dinamică a coordonatelor (`lat`, `longi`) din tabela `points` a bazei de date.
+* Randare markeri pe hartă cu etichete/descrieri customizate.
 
 ### 3. 📄 Vizualizare Documente & Portofoliu
-* **Secțiune CV Multi-limbă:** Vizualizare PDF integrată responsiv (full-height `iframe`) cu selector de limbă (RO / EN)[cite: 1].
-* **Centru Proiecte:** Carduri interactive de proiecte cu previzualizare imagini și descărcare documentație tehnică (format `.pdf` și `.zip`)[cite: 1].
+* **Secțiune CV Multi-limbă:** Vizualizare PDF integrată responsiv (full-height `iframe`) cu selector de limbă (RO / EN).
+* **Centru Proiecte:** Carduri interactive de proiecte cu previzualizare imagini și descărcare documentație tehnică (format `.pdf` și `.zip`).
 
 ---
 
