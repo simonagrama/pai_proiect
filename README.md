@@ -44,3 +44,52 @@ pai_proiect/
 ├── logout.php          # Distrugerea sesiunii curente
 ├── Imagini/            # Imagini și diagrame folosite în CV
 └── PDF_documente/      # Documentația tehnică și CV-urile în format PDF/ZIP
+
+```
+
+---
+
+## ⚙️ Instalare și Rulare Locală
+
+1. **Clonarea repozitoriului:**
+   ```bash
+   git clone [https://github.com/simonagrama/pai_proiect.git](https://github.com/simonagrama/pai_proiect.git)
+    ```
+
+2. **Configurarea Mediului Local:**
+
+* Porniți modulul Apache și MySQL în XAMPP / WAMP.
+
+* Copiați folderul proiectului în directorul htdocs (XAMPP) sau www (WAMP).
+
+3. **Importul Bazei de Date:**
+
+* Deschideți http://localhost/phpmyadmin.
+
+* Creați baza de date pai_proiect.
+
+* Creați tabelele users și points conform structurii:
+
+* * users: ID, user, password
+
+* * points: ID, lat, longi, description
+
+* Accesarea Aplicației:
+
+* * Deschideți în browser: http://localhost/pai_proiect/login_view.php
+
+---
+
+## 👤 Autor
+
+* **Simona Grama**
+
+* Facultatea de Inginerie Electrică și Știința Calculatoarelor (IESC)
+
+* Tehnologii și Sisteme de Telecomunicații
+
+* Universitatea Transilvania din Brașov
+
+---
+
+
