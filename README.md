@@ -42,5 +42,5 @@ pai_proiect/
 ├── cv.php              # Secțiunea CV (suport multi-limbă)
 ├── proiecte.php        # Secțiunea de afișare a portofoliului
 ├── logout.php          # Distrugerea sesiunii curente
-├── Imagini/            # Imagini și diagrame folosite în proiect
+├── Imagini/            # Imagini și diagrame folosite în CV
 └── PDF_documente/      # Documentația tehnică și CV-urile în format PDF/ZIP
